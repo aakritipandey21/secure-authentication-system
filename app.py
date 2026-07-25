@@ -1,5 +1,10 @@
 import streamlit as st
 from auth import register_user, login_user , update_username , update_password
+import os
+from database import*
+
+if not os.path.exists("users.db"):
+    import database
 
 st.set_page_config(page_title="Secure Authentication System", layout="wide")
 
