@@ -2,6 +2,14 @@
 
 A secure authentication system built with Python, Streamlit, SQLite, and BCrypt.
 
+
+
+🚀 **Live Demo:**
+ https://secure-appentication-system-4gsp3z6cd92r8yuc3oavkp.streamlit.app
+
+📂 **Source Code:** 
+https://github.com/aakritipandey21/secure-authentication-system
+
 ## Features
 
 - 👤 User Registration
