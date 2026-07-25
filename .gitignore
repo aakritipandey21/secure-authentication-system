@@ -1,0 +1,4 @@
+____pycache___/
+*.pyc
+users.db
+.env
